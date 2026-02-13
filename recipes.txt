@@ -1,0 +1,5 @@
+Pancakes|Iliya|Breakfast|10|2|food_pictures/pancakes.jfif|Mix flour and water into a smooth batter. Heat a pan and pour small portions. Cook 2-3 minutes per side until golden.|flour:1.0,water:1.0
+Scrambled Eggs|Iliya|Breakfast|5|2|food_pictures/scrambled_egg.jpg|Whisk eggs with milk. Melt butter in a pan. Cook mixture while stirring gently until fluffy.|eggs:3.0,milk:0.25,butter:1.0
+Alfredo Pasta|Iliya|Lunch|20|3|food_pictures/alfredo.jfif|Boil pasta. In a pan, melt butter and add cream. Mix in grated cheese to make sauce. Drain pasta and toss with sauce. Serve hot.|pasta:1.0,butter:1.0,milk:1.0
+Grilled Chicken|Iliya|Dinner|15|2|food_pictures/grilled_chicken.jfif|Rub chicken with olive oil and salt. Cook in a pan 6-7 minutes per side until fully cooked.|chicken breast:2.0,olive oil:1.0,salt:1.0
+Cake|Iliya|Dessert|45|6|..\..\Pictures\Recipe Images\Best-Vanilla-Cake-Recipe-6.jpeg|Mix ingredients, bake in the oven|flour:2.0,milk:1.0,eggs:2.0

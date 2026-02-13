@@ -1,0 +1,11 @@
+flour|455|cups
+water|0|cups
+yeast|21|tsp
+eggs|72|pieces
+milk|103|cups
+butter|102|tbsp
+pasta|200|cups
+tomato sauce|80|cups
+olive oil|119|tbsp
+chicken breast|165|pieces
+salt|0|tsp
